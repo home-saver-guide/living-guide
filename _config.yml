@@ -15,3 +15,4 @@ amazon_tags:              # Amazon Associates 트래킹 ID (언어별 스토어)
 aliexpress_ready: false   # AliExpress Portals (전 세계 공통 링크)
 languages: [ko, en, ja]   # 1단계. 2단계에서 es, de 추가
 plugins: [jekyll-feed, jekyll-sitemap, jekyll-seo-tag]
+exclude: [CLAUDE.md, Gemfile, Gemfile.lock, README.md]
