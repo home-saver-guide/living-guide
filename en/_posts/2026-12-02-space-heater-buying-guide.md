@@ -1,0 +1,36 @@
+---
+layout: post
+title: "How to Choose a Space Heater: Types, Running Costs and Safety"
+lang: en
+---
+A space heater can keep one room warm without heating the whole house. The right type depends on the room size, how long you run it, and who is around it.
+
+## The four main types
+
+| Type | Best for | Pros | Cons |
+|---|---|---|---|
+| Ceramic (fan) | Small rooms, quick heat | Heats fast, compact, cheap | Fan noise, warmth fades quickly when off |
+| Oil-filled radiator | Bedrooms, long sessions | Silent, steady heat, retains warmth | Slow to warm up, heavy |
+| Infrared (radiant) | Spot heating a person | Instant warmth on skin, good for drafty spaces | Doesn't warm the air much |
+| Micathermic panel | Living rooms, wall mounting | Quiet, slim, mix of radiant and convection | Pricier, surface can get hot |
+
+## What it costs to run
+Plug-in electric heaters all turn electricity into heat at essentially the same efficiency, so cost depends on **watts × hours**. A 1,500 W heater running for one hour uses 1.5 kWh; multiply by your electricity rate to get the cost per hour. A thermostat and an eco mode save the most, because the heater cycles off once the room is warm.
+
+## Safety checklist
+1. **Tip-over switch** and **overheat protection** are non-negotiable.
+2. Look for a recognized safety certification mark (for example UL or ETL in the US).
+3. Plug directly into the wall, never into an extension cord or power strip.
+4. Keep about 3 feet (1 m) of clearance from beds, curtains and furniture.
+5. Don't leave it running while you sleep unless it is designed for that and has a timer.
+
+## Quick picks by situation
+- **Bedroom at night:** oil-filled radiator with a thermostat and timer.
+- **Home office, under a desk:** small ceramic heater with tip-over protection.
+- **Drafty garage or workshop:** infrared heater aimed at where you stand.
+- **Living room:** micathermic panel or a larger oil-filled model.
+
+## Bottom line
+Match the heater to the room and the hours you use it. For most people, a thermostat-controlled oil-filled radiator for long use, or a ceramic heater for quick bursts, covers everything.
+
+*Disclosure: this page may contain affiliate links. If you buy through them, we may earn a commission at no extra cost to you.*

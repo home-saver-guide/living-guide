@@ -1,0 +1,13 @@
+---
+layout: default
+---
+<article class="post">
+  <h1 class="post-title">{{ page.title }}</h1>
+  <p class="post-meta">{{ page.date | date: "%Y-%m-%d" }}</p>
+  <div class="post-content">{{ content }}</div>
+  {% if page.lang == "ko" and site.coupang_banner_id != "" %}
+  <div class="coupang"><script src="https://ads-partners.coupang.com/g.js"></script>
+  <script>new PartnersCoupang.G({"id":{{ site.coupang_banner_id }},"template":"carousel","trackingCode":"","width":"680","height":"140"});</script></div>
+  <p style="font-size:12px;color:#888">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+  {% endif %}
+</article>

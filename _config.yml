@@ -1,0 +1,16 @@
+title: Living Guide
+description: 생활비 절약 · Save money at home · 暮らしの節約ガイド
+theme: minima
+lang: ko
+permalink: /:categories/:year/:month/:title/
+baseurl: "/living-guide"
+url: "https://home-saver-guide.github.io"
+# 승인 후 채우기
+adsense_client: ""        # 예: ca-pub-1234567890
+coupang_banner_id: ""     # 쿠팡파트너스 다이나믹 배너 id (ko)
+amazon_tags:              # Amazon Associates 트래킹 ID (언어별 스토어)
+  en: ""                  # amazon.com
+  ja: ""                  # amazon.co.jp
+aliexpress_ready: false   # AliExpress Portals (전 세계 공통 링크)
+languages: [ko, en, ja]   # 1단계. 2단계에서 es, de 추가
+plugins: [jekyll-feed, jekyll-sitemap, jekyll-seo-tag]
