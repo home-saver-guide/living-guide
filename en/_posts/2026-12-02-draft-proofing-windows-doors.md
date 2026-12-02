@@ -3,6 +3,15 @@ layout: post
 title: "How to Draft-Proof Your Windows and Doors This Winter (Renter-Friendly Options Included)"
 lang: en
 date: 2026-12-02
+amazon_picks:
+  - label: "Self-adhesive foam weatherstripping"
+    query: "foam weatherstrip tape"
+  - label: "Door draft stoppers"
+    query: "door draft stopper"
+  - label: "Window insulation film kits"
+    query: "window insulation film kit"
+  - label: "Removable caulk / weatherseal"
+    query: "removable weatherseal caulk"
 ---
 If one room always feels colder than the thermostat says, or you feel a chill near the window even when it is closed, you probably have drafts. Air leaks let warm air out and cold air in, so your heating runs longer for the same comfort. Sealing them is one of the cheapest home improvements you can do yourself, and most of it takes an afternoon.
 

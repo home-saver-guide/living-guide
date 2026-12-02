@@ -13,4 +13,15 @@ layout: default
   <script>new PartnersCoupang.G({"id":{{ site.coupang_banner_id }},"template":"carousel","trackingCode":"{{ site.coupang_tracking_code }}","width":"680","height":"140","tsource":""});</script></div>
   <p style="font-size:12px;color:#888">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
   {% endif %}
+  {% assign amz_tag = site.amazon_tags[page.lang] %}
+  {% if page.amazon_picks and amz_tag and amz_tag != "" %}
+  {% if page.lang == "ja" %}{% assign amz_host = "www.amazon.co.jp" %}{% else %}{% assign amz_host = "www.amazon.com" %}{% endif %}
+  <div class="amazon-picks" style="margin:24px 0;padding:14px 16px;border:1px solid #e3e3e3;border-radius:8px;background:#fafafa">
+    <p style="margin:0 0 8px;font-weight:bold">{% if page.lang == "ja" %}Amazonで探す{% else %}Shop these on Amazon{% endif %}</p>
+    <ul style="margin:0 0 8px">
+    {% for pick in page.amazon_picks %}<li><a href="https://{{ amz_host }}/s?k={{ pick.query | url_encode }}&amp;tag={{ amz_tag }}" target="_blank" rel="sponsored nofollow noopener">{{ pick.label }}</a></li>
+    {% endfor %}</ul>
+    <p style="margin:0;font-size:12px;color:#888">{% if page.lang == "ja" %}Amazonのアソシエイトとして、当サイトは適格販売により収入を得ています。{% else %}As an Amazon Associate I earn from qualifying purchases.{% endif %}</p>
+  </div>
+  {% endif %}
 </article>

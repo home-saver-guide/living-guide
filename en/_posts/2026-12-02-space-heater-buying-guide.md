@@ -2,6 +2,16 @@
 layout: post
 title: "How to Choose a Space Heater: Types, Running Costs and Safety"
 lang: en
+date: 2026-12-02
+amazon_picks:
+  - label: "Oil-filled radiator heaters"
+    query: "oil filled radiator heater"
+  - label: "Ceramic space heaters with tip-over shutoff"
+    query: "ceramic space heater tip over"
+  - label: "Infrared space heaters"
+    query: "infrared space heater"
+  - label: "Plug-in energy usage meters"
+    query: "electricity usage monitor plug"
 ---
 A space heater can keep one room warm without heating the whole house. The right type depends on the room size, how long you run it, and who is around it.
 
