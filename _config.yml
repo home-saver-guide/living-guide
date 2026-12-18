@@ -12,7 +12,7 @@ coupang_tracking_code: "AF7368419"
 amazon_tags:              # Amazon Associates 트래킹 ID (언어별 스토어)
   en: "livingguide0f-20"  # amazon.com
   ja: ""                  # amazon.co.jp
-pinterest_verify: ""        # Pinterest 사이트 소유 확인 코드 (p:domain_verify content 값)
+pinterest_verify: "9d70b707b4f9671af80d01bd8116c82b"        # Pinterest 사이트 소유 확인 코드 (p:domain_verify content 값)
 aliexpress_ready: false   # AliExpress Portals (전 세계 공통 링크)
 languages: [ko, en, ja]   # 1단계. 2단계에서 es, de 추가
 plugins: [jekyll-feed, jekyll-sitemap, jekyll-seo-tag]
