@@ -12,6 +12,19 @@ amazon_picks:
     query: "water heater insulation blanket"
   - label: "Digital thermometers for checking tap temperature"
     query: "digital kitchen thermometer instant read"
+image: /assets/pins/en/2026-12-11-water-heater-winter-savings-1.jpg
+pin:
+  kicker: "Winter energy savings"
+  headline: "Lower Your Water Heater Costs This Winter"
+  sub: "Without cold showers"
+  points:
+    - "Check your temperature setting"
+    - "Cut standby heat loss"
+    - "Use less hot water without noticing"
+    - "Easy maintenance that keeps it efficient"
+  hook: "Is your water heater set too hot?"
+  hook_sub: "Around 120°F (49°C) is commonly recommended. Here's how to check."
+  description: "Cut water heating costs this winter without giving up hot showers. How to check your water heater temperature with a kitchen thermometer, reduce standby heat loss on tank heaters, use less hot water without noticing, basic maintenance, and the safety points you should never skip."
 ---
 Water heating is one of the bigger energy uses in most homes, and in winter it works harder: the water coming into your house is colder, showers run longer, and holiday guests mean more laundry and dishes. You don't have to give up hot showers to bring that cost down. Most of the savings come from a handful of low-cost settings and habits.
 
