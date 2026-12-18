@@ -12,6 +12,19 @@ amazon_picks:
     query: "infrared space heater"
   - label: "Plug-in energy usage meters"
     query: "electricity usage monitor plug"
+image: /assets/pins/en/2026-12-02-space-heater-buying-guide-1.jpg
+pin:
+  kicker: "Heating guide"
+  headline: "How to Choose a Space Heater"
+  sub: "Types, running costs and safety, explained simply"
+  points:
+    - "4 heater types compared"
+    - "The running-cost math"
+    - "5-point safety checklist"
+    - "Best pick for each room"
+  hook: "A 1,500 W heater uses 1.5 kWh every hour."
+  hook_sub: "How to pick the right type and keep the running cost down"
+  description: "Ceramic, oil-filled radiator, infrared or micathermic panel? Compare the 4 main space heater types, learn the simple watts x hours formula to estimate running costs, and check the 5 safety features to look for. Includes quick picks for bedrooms, home offices, garages and living rooms."
 ---
 A space heater can keep one room warm without heating the whole house. The right type depends on the room size, how long you run it, and who is around it.
 

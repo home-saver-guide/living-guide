@@ -12,6 +12,19 @@ amazon_picks:
     query: "refrigerator freezer thermometer"
   - label: "Freezer labels and markers"
     query: "freezer labels food"
+image: /assets/pins/en/2026-12-04-holiday-leftovers-storage-1.jpg
+pin:
+  kicker: "Kitchen money savers"
+  headline: "Store & Freeze Holiday Leftovers Safely"
+  sub: "Waste less food and stretch your grocery budget into January"
+  points:
+    - "The 2-hour fridge rule"
+    - "Cool big batches fast"
+    - "Freeze, thaw and reheat safely"
+    - "A simple \"eat first\" system"
+  hook: "Holiday leftovers: fridge within 2 hours."
+  hook_sub: "Plus how to freeze, thaw and reheat them safely"
+  description: "Make holiday leftovers last longer and waste less food. How to cool big batches quickly, how long leftovers keep in the fridge, how to freeze turkey, ham and sides, safe thawing and reheating, and an easy eat-first system so nothing gets forgotten at the back of the fridge."
 ---
 Holiday meals tend to produce more food than anyone can eat in a day or two. Throwing it out is like throwing money in the trash, but keeping it too long is a food safety risk. The good news is that a little planning on the day of the meal makes leftovers last longer, taste better, and stretch your grocery budget into January.
 

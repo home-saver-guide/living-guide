@@ -1,0 +1,45 @@
+---
+layout: null
+permalink: /en/pinterest.xml
+sitemap: false
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Living Guide: Save Money at Home</title>
+<link>{{ "/en/" | absolute_url }}</link>
+<description>Practical guides to cut household costs: heating, energy, food and home care.</description>
+<language>en</language>
+<lastBuildDate>{{ site.time | date_to_rfc822 }}</lastBuildDate>
+<atom:link href="{{ page.url | absolute_url }}" rel="self" type="application/rss+xml"/>
+{%- comment -%}
+Pinterest auto-publishes one Pin per item. Pin 1 goes out when the post is published;
+pin 2 (the "hook" design) is added only once the post is 3+ days old, so it goes out
+with a later build and the account gets fresh Pins between posts.
+Images come from assets/pins/en/<post file name>-<n>.jpg (made by _tools/pins/make_pins.js).
+{%- endcomment -%}
+{%- assign now_s = site.time | date: "%s" | plus: 0 %}
+{%- for post in site.categories.en limit: 40 %}
+{%- if post.pin %}
+{%- assign post_s = post.date | date: "%s" | plus: 0 %}
+{%- assign age_days = now_s | minus: post_s | divided_by: 86400 %}
+{%- capture base %}/assets/pins/en/{{ post.date | date: "%Y-%m-%d" }}-{{ post.slug }}{% endcapture %}
+{%- for v in (1..2) %}
+{%- if v == 2 and age_days < 3 %}{% continue %}{% endif %}
+{%- capture img %}{{ base }}-{{ v }}.jpg{% endcapture %}
+{%- assign found = site.static_files | where: "path", img | first %}
+{%- if found %}
+<item>
+  <title>{% if v == 2 and post.pin.hook %}{{ post.pin.hook | xml_escape }}{% else %}{{ post.title | xml_escape }}{% endif %}</title>
+  <link>{{ post.url | absolute_url }}?utm_source=pinterest&amp;utm_medium=rss&amp;utm_content=pin{{ v }}</link>
+  <guid isPermaLink="false">{{ post.url | absolute_url }}#pin{{ v }}</guid>
+  <pubDate>{{ post.date | date_to_rfc822 }}</pubDate>
+  <description>{{ post.pin.description | default: post.excerpt | strip_html | strip_newlines | truncate: 480 | xml_escape }}</description>
+  <media:content url="{{ img | absolute_url }}" medium="image" type="image/jpeg" width="1000" height="1500"/>
+</item>
+{%- endif %}
+{%- endfor %}
+{%- endif %}
+{%- endfor %}
+</channel>
+</rss>

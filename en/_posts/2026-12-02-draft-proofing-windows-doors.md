@@ -12,6 +12,19 @@ amazon_picks:
     query: "window insulation film kit"
   - label: "Removable caulk / weatherseal"
     query: "removable weatherseal caulk"
+image: /assets/pins/en/2026-12-02-draft-proofing-windows-doors-1.jpg
+pin:
+  kicker: "Winter home tips"
+  headline: "Draft-Proof Your Windows & Doors"
+  sub: "Cheap fixes you can do in an afternoon, renter-friendly options included"
+  points:
+    - "4 simple tests to find drafts"
+    - "Which seal goes where"
+    - "Renter-friendly fixes"
+    - "What you should never seal"
+  hook: "Cold near a closed window? That's a draft."
+  hook_sub: "Find it with 4 free tests, then seal it the cheap way"
+  description: "Feel a chill near closed windows or doors? Learn 4 simple ways to find drafts (hand, paper, light and smoke tests), which weatherstripping, caulk or window film fits each gap, and renter-friendly fixes that come off when you move out. Lower your heating bill this winter with a one-afternoon DIY plan."
 ---
 If one room always feels colder than the thermostat says, or you feel a chill near the window even when it is closed, you probably have drafts. Air leaks let warm air out and cold air in, so your heating runs longer for the same comfort. Sealing them is one of the cheapest home improvements you can do yourself, and most of it takes an afternoon.
 

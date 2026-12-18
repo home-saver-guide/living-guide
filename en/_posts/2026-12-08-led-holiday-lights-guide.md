@@ -12,6 +12,19 @@ amazon_picks:
     query: "outdoor extension cord weatherproof"
   - label: "Light clips for gutters and shingles"
     query: "christmas light clips gutter"
+image: /assets/pins/en/2026-12-08-led-holiday-lights-guide-1.jpg
+pin:
+  kicker: "Holiday decorating"
+  headline: "LED Holiday Lights: Save Money, Decorate Safely"
+  sub: "How to choose lights and cut what they cost to run"
+  points:
+    - "LED vs. incandescent"
+    - "The running-cost formula"
+    - "Safety checklist before you plug in"
+    - "Store lights so they last"
+  hook: "What do your holiday lights really cost to run?"
+  hook_sub: "Watts ÷ 1,000 × hours × days = kWh. Here's the rest."
+  description: "Christmas lights can quietly raise your electric bill. Compare LED and incandescent strings, use a simple formula to estimate what your display costs to run, and follow an indoor and outdoor safety checklist, ladder tips and a storage method that keeps lights tangle-free for next year."
 ---
 Holiday lights are one of the cheapest ways to make a home feel festive, but they can quietly add to your electric bill, and every year some decorations end up causing fires or falls. The good news is that a few smart choices, mostly about bulb type, timers, and how you plug things in, make your display cheaper to run and much safer.
 
