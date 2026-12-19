@@ -4,6 +4,8 @@ title: "Fun Picks from History Nobody Told You"
 lang: en
 permalink: /en/history-picks/
 amazon_picks:
+  - label: "🚀 The Space Needle balances 5 ft up: Space Needle 3D metal model"
+    query: "Space Needle 3D metal model kit"
   - label: "🏛️ The Capitol dome is painted iron: U.S. Capitol 3D puzzle"
     query: "US Capitol 3D puzzle"
   - label: "💡 The Hollywood Sign was a temporary ad: light-up marquee letters"
