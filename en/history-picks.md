@@ -4,6 +4,8 @@ title: "Fun Picks from History Nobody Told You"
 lang: en
 permalink: /en/history-picks/
 amazon_picks:
+  - label: "🏛️ A secret cave hides under the Lincoln Memorial: Lincoln Memorial building set"
+    query: "Lincoln Memorial architecture building set"
   - label: "🚀 The Space Needle balances 5 ft up: Space Needle 3D metal model"
     query: "Space Needle 3D metal model kit"
   - label: "🏛️ The Capitol dome is painted iron: U.S. Capitol 3D puzzle"
