@@ -4,6 +4,8 @@ title: "Fun Picks from History Nobody Told You"
 lang: en
 permalink: /en/history-picks/
 amazon_picks:
+  - label: "🦉 NYC's big Christmas tree began with tin cans: little owl hand puppet"
+    query: "little owl hand puppet"
   - label: "🏛️ A piano got the White House gutted: White House building set"
     query: "White House architecture building set"
   - label: "🏛️ A secret cave hides under the Lincoln Memorial: Lincoln Memorial building set"
