@@ -4,6 +4,8 @@ title: "Fun Picks from History Nobody Told You"
 lang: en
 permalink: /en/history-picks/
 amazon_picks:
+  - label: "🌉 London Bridge moved to Arizona: London Tower Bridge 3D metal model"
+    query: "London Tower Bridge 3D metal model kit"
   - label: "🐑 Central Park once had 200 sheep: black-face sheep plush"
     query: "black face sheep plush"
   - label: "🦉 NYC's big Christmas tree began with tin cans: little owl hand puppet"
