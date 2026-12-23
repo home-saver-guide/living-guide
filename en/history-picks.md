@@ -4,6 +4,8 @@ title: "Fun Picks from History Nobody Told You"
 lang: en
 permalink: /en/history-picks/
 amazon_picks:
+  - label: "💡 A 4,800-ton lighthouse rode half a mile on soap: light-up lighthouse building set"
+    query: "light up lighthouse building block set"
   - label: "🗼 The Leaning Tower of Pisa first leaned the other way: Leaning Tower building block set"
     query: "Leaning Tower of Pisa building block set"
   - label: "🌉 London Bridge moved to Arizona: London Tower Bridge 3D metal model"
